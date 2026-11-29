@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1795984750|11742889';
+const CACHE_VERSION = '1795985977|2691548';
 /** @type {string} */
 const CACHE_PREFIX = 'Project Overcity-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
